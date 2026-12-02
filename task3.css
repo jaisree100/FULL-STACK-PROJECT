@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.body{
+  background: #f08080;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.nav{
+  font-size: 30px;
+  display: flex;
+  gap: 25px;
+}
+.text{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 30px;
+  font-weight: bold;
+  color: #f7f9b2;
+}
