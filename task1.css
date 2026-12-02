@@ -1,0 +1,21 @@
+.avatar{
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+}
+.tab,th,td{
+  border-collapse: collapse;
+  padding: 10px;
+  border-style: solid;
+  border-radius: 1px;
+}
+.hob{
+  padding-left: 50px;
+}
+
+.dot-line{
+  display: inline-block;
+  border-bottom: 2px dashed;
+  padding-bottom:0px ;
+  line-height: 0.65;
+}
